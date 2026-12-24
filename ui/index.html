@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="color-scheme" content="light dark">
+<title>Tiptoe Magpie</title>
+<link rel="stylesheet" href="./style.css">
+<body data-state="title">
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="area"></div>
+
+<header id="top">
+  <output id="height"><span id="metres">0</span><small data-say="m">m</small></output>
+  <button id="pause" class="round" data-say-label="pause" aria-label="Pause"><i class="bars"></i></button>
+</header>
+<p id="hint" role="status"></p>
+<p id="place" aria-hidden="true"></p>
+<div id="hand" aria-hidden="true"><i class="track"></i><i class="finger"></i><kbd>←</kbd><kbd>→</kbd></div>
+
+<main id="title">
+  <h1 data-say="title">Tiptoe Magpie</h1>
+  <div id="arch" class="span" aria-hidden="true"></div>
+  <button id="play" class="go" data-say="play">Hop!</button>
+  <button id="straight" class="quiet" data-say="straight">I've played before. Straight to the sky!</button>
+  <nav id="ways">
+    <button data-opens="today"><i class="pic sun"></i><span data-say="today">Today's sky</span></button>
+    <button data-opens="week"><i class="pic flag"></i><span data-say="week">This week</span></button>
+    <button data-opens="bridge"><i class="pic bridge"></i><span data-say="bridge">The bridge</span></button>
+    <button data-opens="mine"><i class="pic nest"></i><span data-say="mine">My hops</span></button>
+  </nav>
+</main>
+
+<section id="paused" class="card" role="dialog" aria-labelledby="paused-title">
+  <h2 id="paused-title" data-say="paused">A little rest</h2>
+  <p id="left-at"></p>
+  <button class="go" id="on" data-say="go_on">Go on</button>
+  <div class="pair"><button class="quiet sound"></button><button class="quiet" id="home" data-say="home">First screen</button></div>
+</section>
+
+<section id="over" class="card" role="dialog" aria-labelledby="result">
+  <img id="sitting" src="./art/magpie-sit.webp" alt="">
+  <p id="kind"></p>
+  <h2 id="result"></h2>
+  <p id="line"></p>
+  <div id="build"><div class="span"></div><p></p></div>
+  <button class="go" id="again" data-say="again">Hop again</button>
+  <div class="pair"><button class="quiet" id="learn" data-say="learn">Learn step by step</button><button class="quiet" id="leave" data-say="home">First screen</button></div>
+</section>
+
+<section id="elsewhere" class="card" role="dialog" aria-labelledby="elsewhere-title">
+  <h2 id="elsewhere-title" data-say="elsewhere">Opened somewhere else</h2>
+  <p data-say="elsewhere_why">Your hop goes on there.</p>
+  <button class="go" id="here" data-say="here">Go on here</button>
+</section>
+
+<aside id="cards">
+  <div class="right">
+  <section id="today" class="sheet">
+    <h2 data-say="today">Today's sky</h2>
+    <p data-say="today_why">One sky for everyone here. Try it as often as you like.</p>
+    <dl id="day"></dl>
+    <button class="go small" id="play-today" data-say="play_today">Hop into it</button>
+  </section>
+  <section id="bridge" class="sheet">
+    <h2 data-say="bridge">The bridge</h2>
+    <p data-say="bridge_why">Every metre anyone hops this week brings magpies to the bridge.</p>
+    <div class="span"></div>
+    <p id="built"></p>
+  </section>
+  </div>
+  <div class="left">
+  <section id="week" class="sheet">
+    <h2 data-say="week">This week</h2>
+    <ol id="ranking"></ol>
+    <p id="few"></p>
+  </section>
+  <section id="mine" class="sheet">
+    <h2 data-say="mine">My hops</h2>
+    <p id="best"></p>
+    <ol id="results"></ol>
+    <p id="runs"></p>
+    <button class="quiet sound"></button>
+    <label id="out"><input type="checkbox" id="nameless"> <span data-say="leave_name_out">Leave my name out</span></label>
+    <button class="quiet" id="clear" data-say="clear">Delete my hops</button>
+  </section>
+  </div>
+  <button id="close" class="round" data-say-label="close" aria-label="Close"><i class="cross"></i></button>
+</aside>
+<p id="note" role="alert"></p>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

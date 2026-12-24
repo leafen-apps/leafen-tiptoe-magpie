@@ -1,0 +1,17 @@
+Required Notice: Copyright 2026 Leafen contributors (https://github.com/leafen-apps)
+
+This repository is under the PolyForm Shield License 1.0.0 (see LICENSE.md).
+For other terms, write to hello@leafen.org.
+
+worker/host.go, ui/leafen.js and ui/leafen-doc.js are copies of Leafen's app
+platform SDK (https://github.com/leafen-org/leafen, sdk/platform), Copyright 2026
+Leafen contributors, under the Apache License, Version 2.0 (see
+LICENSES/Apache-2.0.txt).
+
+ui/fonts/jua.woff2 is a part of the font Jua (only the letters the app shows),
+Copyright 2018 The BM JUA Project Authors, under the SIL Open Font License,
+Version 1.1 (see LICENSES/OFL-1.1-Jua.txt).
+
+The built worker, workers/main.wasm, holds parts of Go's runtime and standard
+library (https://go.dev), Copyright 2009 The Go Authors, under the BSD 3-Clause
+License (see LICENSES/BSD-3-Clause-Go.txt).
